@@ -1612,8 +1612,8 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/udon/proprietary/vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
 
 PRODUCT_PACKAGES += \
-    android.hardware.ir-service \
-    manifest_oplus_cameraextension_aidl \
-    manifest_oplus_cammidasservice_aidl \
-    manifest_oplus_fingerprint \
-    manifest_touch_aidl
+    android.hardware.ir-service.xml \
+    manifest_oplus_cameraextension_aidl.xml \
+    manifest_oplus_cammidasservice_aidl.xml \
+    manifest_oplus_fingerprint.xml \
+    manifest_touch_aidl.xml
